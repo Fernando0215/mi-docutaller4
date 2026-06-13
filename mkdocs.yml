@@ -1,0 +1,21 @@
+site_name: Documentación SQL
+site_url: https://Fernando0215.github.io/mi-documentacion
+
+theme:
+  name: material
+  language: es
+  palette:
+    primary: blue
+    accent: cyan
+
+markdown_extensions:
+  - admonition
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+  - tables
+
+nav:
+  - Inicio: index.md
+  - Comandos SQL: comandos.md
+  - Diseño de Tablas: tablas.md
